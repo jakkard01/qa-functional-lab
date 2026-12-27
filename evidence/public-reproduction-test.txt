@@ -1,0 +1,15 @@
+✔ Original behavior: 7999 cents (1.23881ms)
+✔ Corrected requirement: 7999 cents (0.166681ms)
+✔ Original behavior: 8000 cents (0.142055ms)
+✔ Corrected requirement: 8000 cents (0.100813ms)
+✔ Original behavior: 8001 cents (0.087843ms)
+✔ Corrected requirement: 8001 cents (0.080361ms)
+✔ Original defect is observable exactly at the threshold (0.337519ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 160.423832
